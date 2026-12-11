@@ -1,13 +1,16 @@
-[{
-  "id": "update-v1.6.0",
-  "type": "info",
-  "date": "2026-09-12T10:45:14.936Z",
+{
+  "id": "update-v1.7.0",
+  "type": "update",
+  "date": "2026-12-11T10:25:55.760Z",
   "translations": {
     "ja": {
+      "summary": "Cirrus Launcher v1.7.0 をリリースしました！いつもご利用ありがとうございます。",
+      "content": "いつも **Cirrus Launcher** をご利用いただき、ありがとうございます！\n\nこの度、**v1.7.0** をリリースいたしました。日頃の温かいご支援やフィードバックに心より感謝申し上げます。\n\n引き続き、新しいバージョンをお楽しみください！"
+    },
+    "en": {
       "title": "First Release",
-      "summary": "たのしいね",
-      "content": "いえい"
+      "summary": "Cirrus Launcher v1.7.0 is now available! Thank you for using Cirrus.",
+      "content": "Hello everyone, and thank you for using **Cirrus Launcher**!\n\nWe have just released **v1.7.0**. We truly appreciate your continued support and feedback as we keep improving Cirrus.\n\nHope you enjoy the new version!"
     }
   }
-}
-]
+},
